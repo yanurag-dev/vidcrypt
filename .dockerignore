@@ -1,0 +1,6 @@
+uploads/
+outputs/
+*.mp4
+*.mov
+*.avi
+.git/

@@ -1,0 +1,10 @@
+services:
+  vidcrypt:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./outputs:/app/outputs
+      - ./config/config.yaml:/app/config/config.yaml
+    restart: unless-stopped
