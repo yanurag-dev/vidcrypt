@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+storage:
+  upload_dir: ./uploads
+  output_dir: ./outputs
+
+qualities:
+  - name: 360p
+    width: 640
+    height: 360
+    bitrate: 800k
+  - name: 720p
+    width: 1280
+    height: 720
+    bitrate: 2500k
+  - name: 1080p
+    width: 1920
+    height: 1080
+    bitrate: 5000k
