@@ -5,9 +5,9 @@ import (
 	"io"
 	"net/http"
 	"os"
-	"vidcrypt/job"
-	"vidcrypt/model"
-	"vidcrypt/storage"
+	"vidcrypt/internal/job"
+	"vidcrypt/internal/model"
+	"vidcrypt/internal/storage"
 
 	"github.com/google/uuid"
 )

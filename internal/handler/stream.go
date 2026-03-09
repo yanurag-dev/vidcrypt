@@ -3,8 +3,8 @@ package handler
 import (
 	"net/http"
 	"path/filepath"
-	"vidcrypt/model"
-	"vidcrypt/storage"
+	"vidcrypt/internal/model"
+	"vidcrypt/internal/storage"
 
 	"github.com/gorilla/mux"
 )

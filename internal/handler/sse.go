@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"net/http"
-	"vidcrypt/model"
+	"vidcrypt/internal/model"
 
 	"github.com/gorilla/mux"
 )

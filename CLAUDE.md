@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 go build ./...
 
 # Run server
-go run main.go
+go run ./cmd/server
 
 # Tidy dependencies
 go mod tidy
@@ -29,13 +29,13 @@ Single Go monolith that accepts video uploads, transcodes them to multiple HLS q
 4. Client polls `GET /videos/{id}/status` (SSE) for real-time progress events
 5. HLS player fetches `GET /videos/{id}/manifest.m3u8` → quality manifests → `.ts` chunks
 
-**Key packages:**
-- `config/` — YAML config loader; qualities (resolution + bitrate) are defined in `config/config.yaml`
-- `model/` — in-memory video store + SSE pub/sub via Go channels
-- `job/` — goroutine worker pool (3 workers); jobs are `chan Job` buffered at 100
-- `transcoder/` — shells out to `ffmpeg` via `os/exec`; generates master HLS manifest from a Go template
-- `handler/` — three HTTP handlers: upload, SSE, stream (manifest + chunks)
-- `storage/` — path helpers for local filesystem layout
+**Key packages (all under `internal/`):**
+- `internal/config/` — YAML config loader; qualities (resolution + bitrate) are defined in `config/config.yaml`
+- `internal/model/` — in-memory video store + SSE pub/sub via Go channels
+- `internal/job/` — goroutine worker pool (3 workers); jobs are `chan Job` buffered at 100
+- `internal/transcoder/` — shells out to `ffmpeg` via `os/exec`; generates master HLS manifest from a Go template
+- `internal/handler/` — three HTTP handlers: upload, SSE, stream (manifest + chunks)
+- `internal/storage/` — path helpers for local filesystem layout
 
 **SSE event shape:**
 ```json

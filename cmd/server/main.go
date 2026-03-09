@@ -4,12 +4,12 @@ import (
 	"fmt"
 	"log"
 	"net/http"
-	"vidcrypt/config"
-	"vidcrypt/handler"
-	"vidcrypt/job"
-	"vidcrypt/model"
-	"vidcrypt/storage"
-	"vidcrypt/transcoder"
+	"vidcrypt/internal/config"
+	"vidcrypt/internal/handler"
+	"vidcrypt/internal/job"
+	"vidcrypt/internal/model"
+	"vidcrypt/internal/storage"
+	"vidcrypt/internal/transcoder"
 
 	"github.com/gorilla/mux"
 )

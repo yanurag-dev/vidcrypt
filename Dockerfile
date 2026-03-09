@@ -7,7 +7,7 @@ COPY go.mod go.sum ./
 RUN go mod download
 
 COPY . .
-RUN go build -o vidcrypt .
+RUN go build -o vidcrypt ./cmd/server
 
 # Final stage
 FROM alpine:3.20
