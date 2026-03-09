@@ -7,9 +7,9 @@ import (
 	"path/filepath"
 	"strings"
 	"text/template"
-	"vidcrypt/config"
-	"vidcrypt/model"
-	"vidcrypt/storage"
+	"vidcrypt/internal/config"
+	"vidcrypt/internal/model"
+	"vidcrypt/internal/storage"
 )
 
 type Transcoder struct {

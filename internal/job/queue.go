@@ -1,6 +1,6 @@
 package job
 
-import "vidcrypt/transcoder"
+import "vidcrypt/internal/transcoder"
 
 type Job struct {
 	VideoID   string
